@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /teste.txt
+Disallow: /flow-bezclean-orcamento.json
+
+Sitemap: https://bezclean.com.br/sitemap.xml
